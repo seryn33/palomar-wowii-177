@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "WOWII 177 — Leaves, independence and the second-smallest degree"
+  name: "WOWII 177: Leaves, independence and the second-smallest degree"
   description: >-
     For a finite connected simple graph G on at least two vertices, let Ls(G) be the
     maximum number of leaves of a spanning tree and b(G) the largest order of an induced
@@ -29,7 +29,7 @@ sources:
     note: >-
       The result described in the Results section of wowii-lean is proved here
       by porting the accompanying Lean development. No priority claim is made.
-  - title: "Written on the Wall II, Conjectures of Graffiti.pc — Conjecture 177"
+  - title: "Written on the Wall II, Conjectures of Graffiti.pc: Conjecture 177"
     contributors:
       - name: "E. DeLaViña"
         role: "Register maintainer"
