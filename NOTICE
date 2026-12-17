@@ -1,0 +1,18 @@
+WOWII 177
+Copyright 2026 Samuel De Queiroz (Prompt ID)
+
+This package ports WowiiLean/WOWII177.lean from
+https://github.com/seryn33/wowii-lean/tree/3f1dd0633dbf216d7aeb21e6657e935a42fbf129
+to Lean 4.35.0 and Mathlib 4.35.0. The proof and this port were assisted by AI.
+
+The Formal Conjectures Authors, Apache License 2.0
+Copyright 2026 The Formal Conjectures Authors.
+Statement adapted for the Palomar module layout from
+https://github.com/google-deepmind/formal-conjectures/blob/b3e094ac60945036fda0c4efb41208220dea9fb4/FormalConjectures/WrittenOnTheWallII/GraphConjecture177.lean
+Graph definitions from FormalConjecturesForMathlib/Combinatorics/SimpleGraph/
+(Degrees.lean, SpanningTree.lean and Induced.lean), reference revision
+https://github.com/google-deepmind/formal-conjectures/tree/e7cc25ef7907e85531f9d50f775cf9f341359c46
+The import and module structure have been changed for this standalone version.
+
+The two-colouring criterion in the proof is from Induced.lean.
+Its documentation has been reworded.

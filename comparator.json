@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "WrittenOnTheWallII.GraphConjecture177.conjecture177"
+  ],
+  "definition_names": [
+    "SimpleGraph.degreeSequence",
+    "SimpleGraph.secondSmallestDegree",
+    "SimpleGraph.Ls",
+    "SimpleGraph.largestInducedBipartiteSubgraphSize",
+    "SimpleGraph.b"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,104 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "WOWII 177 — Leaves, independence and the second-smallest degree"
+  description: >-
+    For a finite connected simple graph G on at least two vertices, let Ls(G) be the
+    maximum number of leaves of a spanning tree and b(G) the largest order of an induced
+    bipartite subgraph. We prove Ls(G) + b(G) ≥ 2α(G) + σ(G), where α is the
+    independence number and σ is the second entry of the nondecreasing degree sequence,
+    counting repetitions.
+  authors:
+    - name: "Samuel De Queiroz"
+      orcid: "0009-0003-7113-7784"
+      github: "seryn33"
+  license: "Apache-2.0"
+  responsible_maintainers: ["Samuel De Queiroz"]
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C05", "05C69"]
+
+sources:
+  - title: "A proof of WOWII Conjecture 177"
+    authors: ["Samuel De Queiroz"]
+    type: other
+    id: "https://github.com/seryn33/wowii-lean/blob/3f1dd0633dbf216d7aeb21e6657e935a42fbf129/README.md"
+    relationship: formalizes
+    note: >-
+      The result described in the Results section of wowii-lean is proved here
+      by porting the accompanying Lean development. No priority claim is made.
+  - title: "Written on the Wall II, Conjectures of Graffiti.pc — Conjecture 177"
+    contributors:
+      - name: "E. DeLaViña"
+        role: "Register maintainer"
+    type: other
+    id: "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/index.html"
+    relationship: background
+    note: >-
+      The source project reports an open entry pending review on 16–17 December 2026.
+      The register records an AI-assisted candidate proof from Riku Sakaguchi dated 20
+      November 2026, still unreviewed. It also credits Waller with the bound in which 1
+      replaces the second-smallest degree.
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/e7cc25ef7907e85531f9d50f775cf9f341359c46/FormalConjectures/WrittenOnTheWallII/GraphConjecture177.lean"
+    relationship: builds-on
+    note: "Original formal-conjectures statement and source of the graph invariants at e7cc25ef7907e85531f9d50f775cf9f341359c46."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/b3e094ac60945036fda0c4efb41208220dea9fb4/FormalConjectures/WrittenOnTheWallII/GraphConjecture177.lean"
+    relationship: builds-on
+    note: "PR #10717 at b3e094ac60945036fda0c4efb41208220dea9fb4 supplies the exact advertised statement of WrittenOnTheWallII.GraphConjecture177.conjecture177."
+  - id: "https://github.com/seryn33/wowii-lean/blob/3f1dd0633dbf216d7aeb21e6657e935a42fbf129/WowiiLean/WOWII177.lean#L479"
+    relationship: adapts
+    note: "Port of proof177 in WowiiLean/WOWII177.lean from seryn33/wowii-lean revision 3f1dd0633dbf216d7aeb21e6657e935a42fbf129, Lean 4.34.1."
+  - id: "https://github.com/seryn33/wowii-lean/blob/3f1dd0633dbf216d7aeb21e6657e935a42fbf129/Audit.lean#L13"
+    relationship: other
+    note: "audit177 checks proof177 directly against WrittenOnTheWallII.GraphConjecture177.conjecture177 with type_of%."
+
+status:
+  scope: >-
+    The inequality in Conjecture 177 is proved in full as
+    WrittenOnTheWallII.GraphConjecture177.conjecture177.
+    Repeated degrees count separately.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: >-
+        Samuel De Queiroz supervised the AI models that assisted with the proof. The source
+        describes this assistance as substantial and does not identify the original models.
+        OpenAI Codex assisted with the Lean 4.35.0 port, documentation and local checks.
+      prompting_notes: >-
+        Preserve the PR statement, port the existing proof to Mathlib alone and
+        check the local build, kernel replay and dependencies of the result.
+  notes: "The human author is responsible for the mathematics. The port makes no claim of independent discovery."
+
+fidelity:
+  divergences: >-
+    The theorem text is that of PR #10717. The port replaces FormalConjecturesUtil with
+    Mathlib and omits the repository category attribute. The definitions from
+    Degrees.lean, SpanningTree.lean and Induced.lean match the supplied excerpts. The
+    complete upstream library was unavailable for an independent revision check.
+
+review:
+  status: "self-assessed"
+  notes: >-
+    The upstream type check is audit177 at revision
+    3f1dd0633dbf216d7aeb21e6657e935a42fbf129. Local checks cover the statement text,
+    Lean build, kernel replay and permitted axioms. The PR review covers the
+    formal-conjectures change. No independent human review of this port is claimed.
+
+alignment:
+  namespace: "WrittenOnTheWallII.GraphConjecture177"
+  statements:
+    - source: "Written on the Wall II, Conjecture 177, formal-conjectures PR #10717"
+      lean: "WrittenOnTheWallII.GraphConjecture177.conjecture177"
+      module: "Solution"
+      status: proved
+      note: "Repeated degrees count separately."
+
+acknowledgements: "The Formal Conjectures Authors, the Lean community and Mathlib contributors."
